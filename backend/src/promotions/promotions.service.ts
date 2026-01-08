@@ -1,9 +1,8 @@
-import { BadRequestException, Delete, Get, Injectable, NotFoundException, Param, Post, Query, Req, UseGuards } from '@nestjs/common';
+import { Injectable } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
 import { Promotion } from './entities/promotion.entity';
 import { LessThan, Like, Repository } from 'typeorm';
 import { GetPromotionsQueryDto } from './dto/get-promotions-query.dto';
-import { Favorite } from 'src/favorites/entities/favorite.entity';
 import { ApiResponse } from './dto/response.dto';
 import {v4 as uuid} from 'uuid'
 import { FavoritesService } from 'src/favorites/favorites.service';

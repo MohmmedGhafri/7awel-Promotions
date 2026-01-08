@@ -50,7 +50,6 @@ export class PromotionsController {
   @UseGuards(SimulatedAuthGuard)
   async favorite(@Req() req, @Param('promotionId') promotionId: number) {
       const userId = req.user.id || 1;
-      console.log('usessrId', userId);
     return this.favoritesService.favoritePromotion(+promotionId, userId);
   }
 
